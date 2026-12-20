@@ -1,0 +1,55 @@
+{
+  "raw_rows": 301,
+  "model_rows": 299,
+  "exact_duplicate_rows_removed": 2,
+  "train_rows": 239,
+  "test_rows": 60,
+  "test_size": 0.2,
+  "random_state": 42,
+  "best_lasso_alpha": 0.01,
+  "cv_mae": {
+    "linear_regression": 3.0890494401227357,
+    "lasso": 1.2157539926761474
+  },
+  "selected_model": "lasso",
+  "lasso_grid": [
+    {
+      "alpha": 0.001,
+      "cv_mae": 1.3327256194267636
+    },
+    {
+      "alpha": 0.01,
+      "cv_mae": 1.2157539926761474
+    },
+    {
+      "alpha": 0.1,
+      "cv_mae": 1.2980062821804723
+    },
+    {
+      "alpha": 0.5,
+      "cv_mae": 1.4295799057391303
+    },
+    {
+      "alpha": 1.0,
+      "cv_mae": 1.6912920118829522
+    },
+    {
+      "alpha": 2.0,
+      "cv_mae": 2.196316024085885
+    },
+    {
+      "alpha": 5.0,
+      "cv_mae": 3.497211763395344
+    },
+    {
+      "alpha": 10.0,
+      "cv_mae": 3.497211763395344
+    },
+    {
+      "alpha": 25.0,
+      "cv_mae": 3.497211763395344
+    }
+  ],
+  "target": "Selling_Price",
+  "target_unit": "dataset price units (lakhs of INR in the source dataset)"
+}

@@ -1,0 +1,26 @@
+{
+  "models": {
+    "linear_regression": {
+      "train_r2": 0.9585493465403334,
+      "test_r2": -0.9076452227183367,
+      "test_mae": 3.318456812915024,
+      "test_rmse": 5.351312474622629,
+      "residual_variance": 24.914013430598207,
+      "test_rows": 60
+    },
+    "lasso": {
+      "train_r2": 0.927040351471442,
+      "test_r2": 0.7884907198643378,
+      "test_mae": 1.1722579432715372,
+      "test_rmse": 1.7818708370798955,
+      "residual_variance": 3.0259176726237733,
+      "test_rows": 60
+    }
+  },
+  "selected_model": "lasso",
+  "selection_basis": "lower 5-fold cross-validation MAE on the training split",
+  "best_lasso_alpha": 0.01,
+  "target": "Selling_Price",
+  "target_unit": "dataset price units (lakhs of INR in the source dataset)",
+  "test_residual_variance": 3.0259176726237733
+}
