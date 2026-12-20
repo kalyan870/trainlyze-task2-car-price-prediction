@@ -34,6 +34,8 @@ results/evaluation_metrics.json
 results/training_summary.json
 results/test_predictions.csv
 results/*.png
+docs/Trainlyze_Task_2_Project_1_Car_Price_Report.pdf
+docs/Trainlyze_Task_2_Project_1_Car_Price_Report.docx
 requirements.txt
 README.md
 ```
@@ -112,4 +114,6 @@ print(f"Estimated price: ₹{price_lakh:.2f} lakh")
 
 ## Submission
 
-The Task 2 brief asks for a public GitHub repository with an executed notebook, dataset sample, evaluation charts, README, and `requirements.txt`, followed by submission of the public repository URL through the official Week 2 form. This local project is prepared for review; publishing and form submission are separate steps.
+The Task 2 brief asks for a public GitHub repository with an executed notebook, dataset sample, evaluation charts, README, and `requirements.txt`, followed by submission of the public repository URL through the official Week 2 form. The public repository is available for that submission.
+
+The submission report is available as [PDF](docs/Trainlyze_Task_2_Project_1_Car_Price_Report.pdf) and [editable Word document](docs/Trainlyze_Task_2_Project_1_Car_Price_Report.docx).
