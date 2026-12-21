@@ -1,0 +1,17 @@
+{
+  "dataset_rows": 284807,
+  "fraud_count": 492,
+  "fraud_rate": 0.001727485630620034,
+  "train_rows": 227845,
+  "test_rows": 56962,
+  "undersampled_train_rows": 788,
+  "threshold": 0.6427372607614543,
+  "precision": 0.07957559681697612,
+  "recall": 0.9183673469387755,
+  "f1": 0.14646053702196907,
+  "average_precision": 0.45783813952037217,
+  "false_negatives": 8,
+  "true_positives": 90,
+  "true_negatives": 55823,
+  "false_positives": 1041
+}
