@@ -2,6 +2,18 @@
 
 An educational used-car resale price regression project. It compares ordinary Linear Regression with Lasso Regression using the CarDekho vehicle dataset. It is a learning example; its predictions are not a market appraisal or guaranteed offer.
 
+## Visual results
+
+The charts below are generated from the executed notebook and saved evaluation outputs.
+
+### Price distribution
+
+![Car price distribution from the Trainlyze dataset](results/eda_price_distribution.png)
+
+### Held-out predictions
+
+![Predicted versus actual car prices and residuals](results/predicted_vs_actual_and_residuals.png)
+
 ## Assignment requirements covered
 
 - Inspect and explore the car dataset, including missing values, duplicate listings, categories, and feature correlations.
