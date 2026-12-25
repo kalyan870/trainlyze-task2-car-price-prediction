@@ -2,6 +2,20 @@
 
 An educational used-car resale price regression project. It compares ordinary Linear Regression with Lasso Regression using the CarDekho vehicle dataset. It is a learning example; its predictions are not a market appraisal or guaranteed offer.
 
+## Model workflow
+
+```mermaid
+flowchart LR
+  D[CarDekho vehicle data] --> C[Remove exact duplicate rows]
+  C --> S[Stratified 80/20 split by price quantiles]
+  S --> P[Fold-local imputation, scaling, and one-hot encoding]
+  P --> L[Linear Regression]
+  P --> A[Five-fold CV selects Lasso alpha]
+  L --> E[Held-out R², MAE, RMSE, residual plots]
+  A --> E
+  A --> M[Export fitted pipeline and prediction helper]
+```
+
 ## Visual results
 
 The charts below are generated from the executed notebook and saved evaluation outputs.
